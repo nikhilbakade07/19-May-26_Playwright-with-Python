@@ -1,0 +1,5 @@
+username,password,status
+tomsmith,SuperSecretPassword!,valid
+invalid_user,wrong_password,invalid
+empty_user,,invalid
+
